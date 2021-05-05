@@ -1,0 +1,1 @@
+![Workflow aplikasi](https://cdn.discordapp.com/attachments/822031643475705897/839160905664561152/Strukdat1.png)
